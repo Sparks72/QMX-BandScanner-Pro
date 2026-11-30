@@ -188,3 +188,11 @@ This project is open source. See LICENSE file for details.
 ---
 
 **73 de DJ0CU**
+
+---
+
+## ☕ Support
+
+If this tool has been useful to you, you're welcome to buy me a coffee: **[paypal.me/PaulHarrison810](https://paypal.me/PaulHarrison810)**
+
+More of my free browser tools: **[sparks72.github.io](https://sparks72.github.io/)**
