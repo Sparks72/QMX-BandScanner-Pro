@@ -626,7 +626,7 @@ canvas {
 
         <!-- System Controls -->
         <div class="system-box">
-            <h3>System <span style="font-size:0.7em; color:#8b949e; font-weight:normal; margin-left:8px;">(115200 baud)</span></h3>
+            <h3>System <span style="font-size:0.7em; color:#8b949e; font-weight:normal; margin-left:8px;">(USB)</span></h3>
             <button id="btnConnect" class="main-btn" data-title="Open Serial Port Connection to Radio">Connect Radio</button>
             <button id="btnAudio" class="main-btn" data-title="Enable Browser Audio (Speakers)">Enable Audio</button>
             <div class="volume-control">
@@ -756,7 +756,7 @@ canvas {
         </div>
         <div style="display:flex; gap:10px; align-items:center; padding:8px 12px; background: rgba(47, 129, 247, 0.05); border-radius: 4px; border-left: 3px solid var(--accent-color);">
             <span class="stat-label" style="min-width:45px;">Dwell:</span>
-            <input type="range" id="dwellSlider" min="0" max="100" value="5" step="1" style="width:120px;" data-title="Loop delay per frequency step. Decrease until error rate appears in status. Optimal: ~5ms at 115200 baud, ~10ms at 38400 baud">
+            <input type="range" id="dwellSlider" min="0" max="100" value="5" step="1" style="width:120px;" data-title="Loop delay per frequency step. Decrease until error rate appears in status.">
             <span id="dwellLabel" style="font-size:0.85em; min-width:40px; font-family: monospace; font-weight: bold; color: var(--accent-color);">5ms</span>
             <span style="font-size:0.7em; color: #8b949e; margin-left: 5px;">(0-100ms)</span>
         </div>
@@ -765,7 +765,7 @@ canvas {
 <script>
     
 	
-	const CONFIG = { baudRate: 115200 };
+	const CONFIG = { baudRate: 115200 };   // Web Serial needs a number to open the port; the radio is a USB virtual COM port and ignores it
 	const TUNING_STEP = 10;
     const state = {
         port: null, isConnected: false, isScanning: false, scanPaused: false, portBusy: false,

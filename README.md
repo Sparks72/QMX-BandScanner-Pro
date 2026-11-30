@@ -9,7 +9,7 @@ A sophisticated web-based band scanner for QMX transceivers...
 ## Features
 
 ### Radio Control
-- **Web Serial API Integration** - Direct browser-based control of QMX transceivers (115200 baud)
+- **Web Serial API Integration** - Direct browser-based control of QMX transceivers over USB
 - **CAT Command Support** - Full Kenwood CAT protocol implementation
 - **Multi-Band Support** - 160m through 2m bands (11 bands total)
 - **Interactive VFO** - Large LCD-style frequency display with direct spectrum clicking
@@ -144,7 +144,7 @@ const CONFIG = {
 **Slow Scanning**
 - Reduce dwell time (try 1-3 ms)
 - Increase step size
-- Check serial baud rate matches radio settings (115200)
+- Make sure no other program (WSJT-X, PuTTY) is using the QMX's COM port
 
 **No Signal Detection**
 - Lower signal threshold
